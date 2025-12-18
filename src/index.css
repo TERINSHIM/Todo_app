@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Kalam:wght@300;400;700&display=swap');
+
+:root {
+  --bg-color: #212121; /* Dark sleek background */
+  --text-primary: #ffffff;
+  --text-secondary: #b0b0b0;
+  
+  /* Sticky Note Colors (Pastel/Vibrant) */
+  --note-yellow: #fff740;
+  --note-pink: #ff7eb9;
+  --note-cyan: #7afcff;
+  --note-green: #feff9c;
+  --note-purple: #e0a6ff;
+  
+  --shadow-light: 0 4px 6px rgba(0,0,0,0.1);
+  --shadow-hover: 0 10px 15px rgba(0,0,0,0.2);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  min-height: 100vh;
+  /* subtle pattern */
+  background-image: radial-gradient(#333 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+h1, h2, h3 {
+  font-weight: 600;
+}
+
+.handwritten {
+  font-family: 'Kalam', cursive;
+}
