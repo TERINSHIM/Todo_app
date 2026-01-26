@@ -13,7 +13,7 @@ const RESULTS = [
 
 const CreateTaskModal = ({ onClose, onAdd }) => {
     const [title, setTitle] = useState('');
-    const [type, setType] = useState('text'); // 'text' or 'checklist'
+    const [type, setType] = useState('text');
     const [description, setDescription] = useState('');
     const [checklistItems, setChecklistItems] = useState([{ id: uuidv4(), text: '', done: false }]);
     const [selectedColor, setSelectedColor] = useState('yellow');
@@ -44,10 +44,10 @@ const CreateTaskModal = ({ onClose, onAdd }) => {
             description: type === 'text' ? description : '',
             checklist: type === 'checklist' ? checklistItems.filter(i => i.text.trim()) : [],
             color: selectedColor,
-            time: time, // "HH:mm" format
-            rotation: Math.random() * 6 - 3, // Random rotation -3 to 3
+            time: time, 
+            rotation: Math.random() * 6 - 3, 
             createdAt: Date.now(),
-            completed: false, // For whole task
+            completed: false,
         };
 
         onAdd(newTask);
